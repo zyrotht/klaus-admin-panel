@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: klaus-admin
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python admin_panel_app.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
